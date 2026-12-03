@@ -4,11 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta
-    name="description"
-    content="Formulario de contacto de Eluen Ariel Torres Rivera."
-  >
-  <title>Contacto | Eluen Ariel Torres Rivera</title>
+  <meta name="description" content="Contacto profesional de Eluen Ariel Torres Rivera. Gestión de proyectos, dirección de operaciones y gestión empresarial.">
+
+  <title>Contacto profesional | Eluen Ariel Torres Rivera</title>
 
   <link rel="stylesheet" href="./css/reset.css">
   <link rel="stylesheet" href="./css/styles.css">
@@ -16,42 +14,146 @@
 
 <body>
 
-  <div id="header-root"></div>
+  <div id="header-root">
+  <header>
+    <nav aria-label="Navegacion principal">
+      <a href="./index.html">Inicio</a>
+      <a href="./about.html">Trayectoria</a>
+      <a href="./assets/CV_Eluen_Torres.pdf">CV</a>
+      <a href="./contacto.html">Contacto</a>
+    </nav>
+  </header>
+</div>
 
   <main>
 
     <section class="contact-section">
 
-      <h1>¿Hablamos de tu próximo proyecto?</h1><p>Disponible para oportunidades profesionales y colaboraciones.</p><div class="contact-options"><a class="contact-option" href="tel:+34680167014">📞 Llamar: +34680167014</a><a class="contact-option" href="https://wa.me/34680167014?text=Hola%2C%20he%20visto%20tu%20portfolio." target="_blank" rel="noopener noreferrer">💬 Escribir por WhatsApp</a><a class="contact-option" href="https://github.com/eluentorres" target="_blank" rel="noopener noreferrer">💻 Mis proyectos en GitHub</a></div><h2>O envíame un mensaje</h2>
+      <h1>Contacto profesional</h1>
 
-      <form action="https://formspree.io/f/xlgkkazv" method="POST" class="contact-form">
-  
-  <div class="form-group">
-    <label for="nombre">Nombre:</label>
-    <input type="text" id="nombre" name="name" required placeholder="Tu nombre completo">
-  </div>
+      <p>
+        Abierto a nuevas oportunidades profesionales y colaboraciones
+        en gestión de proyectos, dirección de operaciones y gestión empresarial.
+      </p>
 
-  <div class="form-group">
-    <label for="email">Correo Electrónico:</label>
-    <input type="email" id="email" name="email" required placeholder="tu@email.com">
-  </div>
+      <p>
+        Especial interés en el entorno empresarial, industrial,
+        logístico y comercial del Campo de Gibraltar.
+      </p>
 
-  <div class="form-group">
-    <label for="mensaje">Mensaje:</label>
-    <textarea id="mensaje" name="message" rows="5" required placeholder="Escribe tu mensaje aquí..."></textarea>
-  </div>
+      <p>
+        <strong>Ubicación:</strong>
+        La Línea de la Concepción, Cádiz, España.
+      </p>
 
-  <button type="submit" class="btn">Enviar Mensaje</button>
-</form>
+      <div class="contact-options">
+
+        <a class="contact-option" href="tel:+34680167014">
+          📞 Llamar: +34 680 167 014
+        </a>
+
+        <a class="contact-option"
+           href="https://wa.me/34680167014?text=Hola%2C%20he%20visto%20tu%20portfolio."
+           target="_blank"
+           rel="noopener noreferrer">
+          💬 Contactar por WhatsApp
+        </a>
+
+        <a class="contact-option"
+           href="./assets/CV_Eluen_Torres.pdf"
+           download>
+          📄 Descargar currículum profesional
+        </a>
+
+        <a class="contact-option"
+           href="./about.html">
+          👤 Consultar trayectoria profesional
+        </a>
+
+        <a class="contact-option"
+           href="https://github.com/eluentorres"
+           target="_blank"
+           rel="noopener noreferrer">
+          💻 GitHub y proyectos tecnológicos
+        </a>
+
+      </div>
+
+      <h2>Envíame un mensaje</h2>
+
+      <form action="https://formspree.io/f/xlgkkazv"
+            method="POST"
+            class="contact-form">
+
+        <div class="form-group">
+          <label for="nombre">Nombre y apellidos:</label>
+          <input type="text"
+                 id="nombre"
+                 name="name"
+                 autocomplete="name"
+                 required
+                 placeholder="Tu nombre completo">
+        </div>
+
+        <div class="form-group">
+          <label for="empresa">Empresa u organización:</label>
+          <input type="text"
+                 id="empresa"
+                 name="company"
+                 autocomplete="organization"
+                 placeholder="Nombre de la empresa (opcional)">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Correo electrónico:</label>
+          <input type="email"
+                 id="email"
+                 name="email"
+                 autocomplete="email"
+                 required
+                 placeholder="tu@email.com">
+        </div>
+
+        <div class="form-group">
+          <label for="asunto">Asunto:</label>
+          <input type="text"
+                 id="asunto"
+                 name="subject"
+                 required
+                 placeholder="Oportunidad profesional, proyecto o colaboración">
+        </div>
+
+        <div class="form-group">
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje"
+                    name="message"
+                    rows="5"
+                    required
+                    placeholder="Cuéntame cómo podemos colaborar..."></textarea>
+        </div>
+
+        <button type="submit" class="btn">
+          Enviar mensaje
+        </button>
+
+      </form>
 
     </section>
-
 
   </main>
 
   <div id="footer-root"></div>
 
+  <a class="floating-whatsapp"
+     href="https://wa.me/34680167014?text=Hola%2C%20he%20visto%20tu%20portfolio."
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Contactar por WhatsApp">
+    💬 WhatsApp
+  </a>
+
   <script type="module" src="./js/main.js"></script>
-<a class="floating-whatsapp" href="https://wa.me/34680167014?text=Hola%2C%20he%20visto%20tu%20portfolio." target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">💬 WhatsApp</a></body>
+
+</body>
 
 </html>
